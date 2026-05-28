@@ -1,0 +1,22 @@
+* {
+  font-family: sans-serif;
+  max-width: 2400px;
+  padding: 0 auto;
+  margin: 0 auto;
+}
+.section3 {
+  background: #ffffff;
+  .infoimg3 {
+    display: flex;
+    justify-content: space-around;
+    .info3 {
+        display: flex;
+      .text1 {
+        color: #F46752;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 17px;
+      }
+    }
+  }
+}
